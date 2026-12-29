@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Kompaktlogo.png" alt="DX Evolution by DL6WPT" width="100%">
+</p>
+
 # 📡 DX Propagator by DL6WPT
 
 ### Where passion meets technology.
