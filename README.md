@@ -14,6 +14,30 @@
 ![Ads](https://img.shields.io/badge/Ads-None-brightgreen)
 
 **100% Free · Ad-free · No registration required**
+## 📥 Downloads / Herunterladen
+
+[![Windows](https://img.shields.io/badge/Windows-v0.7.3-0078D4?style=for-the-badge&logo=windows)](https://github.com/DX-Evolution/DX-Propagator/releases/download/v0.7.3/DX-Propagator-Windows-v0.7.3-x64.zip)
+
+[![Linux](https://img.shields.io/badge/Linux-v0.7.2-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/DX-Evolution/DX-Propagator/releases/download/v0.7.3/DX-Propagator-Linux-v0.7.2-amd64.deb)
+
+[![Android](https://img.shields.io/badge/Android-v0.7.2-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/DX-Evolution/DX-Propagator/releases/download/v0.7.3/DX-Propagator-Android-v0.7.2.apk)
+
+[![Get it from Microsoft](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/detail/9NTC5QX5HQ4P)
+
+### 📦 Releases & Source Code
+
+[![GitHub Releases](https://img.shields.io/badge/GitHub-Releases-181717?style=for-the-badge&logo=github)](https://github.com/DX-Evolution/DX-Propagator/releases/tag/v0.7.3)
+
+Public source code and SHA-256 checksums are available
+on the release page.
+
+Öffentliche Quellcodes und SHA-256-Prüfsummen
+stehen auf der Release-Seite zur Verfügung.
+
+**Release status: Pre-release / Vorabversion**
+
+Full regression testing is pending.
+Vollständige Regressionstests stehen noch aus.
 
 ---
 
