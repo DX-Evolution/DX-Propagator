@@ -152,6 +152,37 @@ Germany · DOK R34
 ---
 
 **73 de DL6WPT**
+---
+
+## 📸 Screenshots
+
+### 🇩🇪 Deutsche Version
+
+| Funkwetter | Bandbedingungen |
+| :---: | :---: |
+| ![Funkwetter](01-Funkwetter.png) | ![Bandbedingungen](02-Bandbedingungen.png) |
+
+| MUF · LUF · FOT | Polarlichter & Aurora |
+| :---: | :---: |
+| ![MUF LUF FOT](03-MUF-LUF-FOT.png) | ![Aurora](04-Polarlichter-Aurora.png) |
+
+### 🇬🇧 English Version
+
+| Overview | Band Conditions |
+| :---: | :---: |
+| ![Overview](01-Overview-EN.png) | ![Band Conditions](02-Band-Conditions-EN.png) |
+
+| Space Weather | ISS & Satellites |
+| :---: | :---: |
+| ![Space Weather](03-Space-Weather-EN.png) | ![ISS and Satellites](04-ISS-Satellites-EN.png) |
+
+---
+
+<p align="center">
+  <strong>DX Evolution by DL6WPT</strong><br>
+  <em>Where passion meets technology.</em><br><br>
+  73 de Lars · DL6WPT
+</p>
 
 *Where passion meets technology.*
 
